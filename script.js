@@ -625,7 +625,7 @@ async function assignCategory(idx) {
     }
   }
   if (!updated) lines.push(`${keyword} => ${category}`);
-  box.value = lines.join("\\n");
+  box.value = lines.join("\n");
   try { localStorage.setItem(LS_KEYS.RULES, box.value); } catch {}
   if (typeof applyRulesAndRender === 'function') applyRulesAndRender({keepPage: true});
 }
